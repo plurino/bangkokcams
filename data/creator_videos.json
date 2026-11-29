@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-11-29T11:27:58.167Z",
+  "last_updated": "2026-11-29T19:54:03.065Z",
   "total_videos": 41,
   "videos": [
+    {
+      "id": "9EKFfUbsMEk",
+      "title": "Pattaya Beach Road Pickpocket Warning – Keep Your Valuables Safe",
+      "channel_name": "ProWalks Bangkok",
+      "channel_slug": "prowalks-bangkok",
+      "channel_avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&auto=format&fit=crop&q=80",
+      "thumbnail_url": "https://i2.ytimg.com/vi/9EKFfUbsMEk/hqdefault.jpg",
+      "published_at": "2026-11-29T11:30:30+00:00",
+      "url": "https://www.youtube.com/watch?v=9EKFfUbsMEk"
+    },
     {
       "id": "u6ILkc3iyak",
       "title": "Biggest Lobster I've EVER Seen! 🦞",
@@ -301,16 +311,6 @@
       "thumbnail_url": "https://i1.ytimg.com/vi/xunA6P4YS4I/hqdefault.jpg",
       "published_at": "2026-11-09T02:00:30+00:00",
       "url": "https://www.youtube.com/watch?v=xunA6P4YS4I"
-    },
-    {
-      "id": "uUBt_C_FUm4",
-      "title": "Pattaya News Update – Jet Ski World Championships, Fireworks, Bali Hai Pier, Rhino Calf",
-      "channel_name": "ProWalks Bangkok",
-      "channel_slug": "prowalks-bangkok",
-      "channel_avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&auto=format&fit=crop&q=80",
-      "thumbnail_url": "https://i2.ytimg.com/vi/uUBt_C_FUm4/hqdefault.jpg",
-      "published_at": "2026-11-09T02:00:04+00:00",
-      "url": "https://www.youtube.com/watch?v=uUBt_C_FUm4"
     },
     {
       "id": "cJoTf_c3iNY",

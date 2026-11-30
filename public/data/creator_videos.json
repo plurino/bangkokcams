@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-11-29T19:54:03.065Z",
+  "last_updated": "2026-11-30T02:25:21.083Z",
   "total_videos": 41,
   "videos": [
+    {
+      "id": "THlU8898U70",
+      "title": "Pattaya & Thailand News Update: TukCom Ground Floor Closes, Gold Drops & Beach Police Checks",
+      "channel_name": "ProWalks Bangkok",
+      "channel_slug": "prowalks-bangkok",
+      "channel_avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&auto=format&fit=crop&q=80",
+      "thumbnail_url": "https://i1.ytimg.com/vi/THlU8898U70/hqdefault.jpg",
+      "published_at": "2026-11-30T02:00:32+00:00",
+      "url": "https://www.youtube.com/watch?v=THlU8898U70"
+    },
     {
       "id": "9EKFfUbsMEk",
       "title": "Pattaya Beach Road Pickpocket Warning – Keep Your Valuables Safe",
@@ -291,16 +301,6 @@
       "thumbnail_url": "https://i1.ytimg.com/vi/pYYUt_dGJR0/hqdefault.jpg",
       "published_at": "2026-11-11T11:00:10+00:00",
       "url": "https://www.youtube.com/watch?v=pYYUt_dGJR0"
-    },
-    {
-      "id": "kZP-gAMPrJo",
-      "title": "Jomtien Beach Road Walkabout (Wombat Kiwi Bar to D Varee Hotel) Bars, Hotels,Restaurants in Pattaya.",
-      "channel_name": "ProWalks Bangkok",
-      "channel_slug": "prowalks-bangkok",
-      "channel_avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&auto=format&fit=crop&q=80",
-      "thumbnail_url": "https://i4.ytimg.com/vi/kZP-gAMPrJo/hqdefault.jpg",
-      "published_at": "2026-11-11T02:00:16+00:00",
-      "url": "https://www.youtube.com/watch?v=kZP-gAMPrJo"
     },
     {
       "id": "xunA6P4YS4I",

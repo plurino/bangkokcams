@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-11-30T02:25:21.083Z",
+  "last_updated": "2026-11-30T12:54:44.640Z",
   "total_videos": 41,
   "videos": [
+    {
+      "id": "hNr7jtPaRoc",
+      "title": "Where Should You Live In BANGKOK 🇹🇭 | Best Areas, Condos & Everyday Essentials",
+      "channel_name": "Retire Cheap Asia",
+      "channel_slug": "retire-cheap-asia",
+      "channel_avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&auto=format&fit=crop&q=80",
+      "thumbnail_url": "https://i1.ytimg.com/vi/hNr7jtPaRoc/hqdefault.jpg",
+      "published_at": "2026-11-30T11:00:33+00:00",
+      "url": "https://www.youtube.com/watch?v=hNr7jtPaRoc"
+    },
     {
       "id": "THlU8898U70",
       "title": "Pattaya & Thailand News Update: TukCom Ground Floor Closes, Gold Drops & Beach Police Checks",
@@ -84,7 +94,7 @@
     },
     {
       "id": "xErhsQ242bg",
-      "title": "I Ate a 13-Pound LOBSTER!! (Nova Scotia, Canada)",
+      "title": "I Tried Canada's BIGGEST Lobsters!! (Nova Scotia) 🇨🇦",
       "channel_name": "Mark Wiens",
       "channel_slug": "mark-wiens",
       "channel_avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200&auto=format&fit=crop&q=80",
@@ -401,16 +411,6 @@
       "thumbnail_url": "https://i1.ytimg.com/vi/064vRRQGuqE/hqdefault.jpg",
       "published_at": "2026-11-01T09:00:04+00:00",
       "url": "https://www.youtube.com/watch?v=064vRRQGuqE"
-    },
-    {
-      "id": "Sd0YW6Da0as",
-      "title": "What To Expect In THAILAND Now 🇹🇭 | New Season, Weather, Travel Tips & Bangkok Vibes",
-      "channel_name": "Retire Cheap Asia",
-      "channel_slug": "retire-cheap-asia",
-      "channel_avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&auto=format&fit=crop&q=80",
-      "thumbnail_url": "https://i4.ytimg.com/vi/Sd0YW6Da0as/hqdefault.jpg",
-      "published_at": "2026-10-31T11:00:08+00:00",
-      "url": "https://www.youtube.com/watch?v=Sd0YW6Da0as"
     }
   ]
 }

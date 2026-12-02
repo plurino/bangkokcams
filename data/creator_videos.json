@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-01T05:30:09.531Z",
-  "total_videos": 41,
+  "last_updated": "2026-12-02T01:08:51.567Z",
+  "total_videos": 40,
   "videos": [
     {
       "id": "hNr7jtPaRoc",
@@ -401,16 +401,6 @@
       "thumbnail_url": "https://i3.ytimg.com/vi/RiLGCCOSdvw/hqdefault.jpg",
       "published_at": "2026-11-02T02:00:29+00:00",
       "url": "https://www.youtube.com/watch?v=RiLGCCOSdvw"
-    },
-    {
-      "id": "064vRRQGuqE",
-      "title": "Pattaya 4K Walk In The Light Rain. Soi BuaKhao, Soi Diana. Thailand 2026.",
-      "channel_name": "Bangkok Walker",
-      "channel_slug": "bangkok-walker",
-      "channel_avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop&q=80",
-      "thumbnail_url": "https://i1.ytimg.com/vi/064vRRQGuqE/hqdefault.jpg",
-      "published_at": "2026-11-01T09:00:04+00:00",
-      "url": "https://www.youtube.com/watch?v=064vRRQGuqE"
     }
   ]
 }

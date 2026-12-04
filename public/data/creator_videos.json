@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-04T03:52:59.409Z",
-  "total_videos": 41,
+  "last_updated": "2026-12-04T14:17:38.395Z",
+  "total_videos": 39,
   "videos": [
+    {
+      "id": "E5G9GpUs4_k",
+      "title": "Pattaya 4K Walk Pattaya International Fireworks Festival 2026.",
+      "channel_name": "Bangkok Walker",
+      "channel_slug": "bangkok-walker",
+      "channel_avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop&q=80",
+      "thumbnail_url": "https://i2.ytimg.com/vi/E5G9GpUs4_k/hqdefault.jpg",
+      "published_at": "2026-12-04T09:00:07+00:00",
+      "url": "https://www.youtube.com/watch?v=E5G9GpUs4_k"
+    },
     {
       "id": "bNU4nlWugjY",
       "title": "Pattaya Property Tour: Spacious Condos & WHAT A SEAVIEW! with Cornerstone",
@@ -14,7 +24,7 @@
     },
     {
       "id": "-JuNQeNHv3g",
-      "title": "I Walked 12 km Across Qingdao. Here's What Nobody Shows You",
+      "title": "Nobody Tells You About Qingdao's West Coast… Until You Walk It",
       "channel_name": "Bangkok 112",
       "channel_slug": "bangkok-112",
       "channel_avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&auto=format&fit=crop&q=80",
@@ -381,36 +391,6 @@
       "thumbnail_url": "https://i3.ytimg.com/vi/fCsW0dOq4hs/hqdefault.jpg",
       "published_at": "2026-11-08T09:00:06+00:00",
       "url": "https://www.youtube.com/watch?v=fCsW0dOq4hs"
-    },
-    {
-      "id": "lz06lrFWgmQ",
-      "title": "Indians Kept Telling Me to Eat HERE!! (Lucknow Food Tour)",
-      "channel_name": "Mark Wiens",
-      "channel_slug": "mark-wiens",
-      "channel_avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200&auto=format&fit=crop&q=80",
-      "thumbnail_url": "https://i1.ytimg.com/vi/lz06lrFWgmQ/hqdefault.jpg",
-      "published_at": "2026-11-04T11:00:39+00:00",
-      "url": "https://www.youtube.com/watch?v=lz06lrFWgmQ"
-    },
-    {
-      "id": "OPqD1v9G5OQ",
-      "title": "This Is Why PATTAYA Is Different Now 🇹🇭 | New Hotels, Changing Prices & Nightlife Vibes",
-      "channel_name": "Retire Cheap Asia",
-      "channel_slug": "retire-cheap-asia",
-      "channel_avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&auto=format&fit=crop&q=80",
-      "thumbnail_url": "https://i4.ytimg.com/vi/OPqD1v9G5OQ/hqdefault.jpg",
-      "published_at": "2026-11-04T11:00:37+00:00",
-      "url": "https://www.youtube.com/watch?v=OPqD1v9G5OQ"
-    },
-    {
-      "id": "Z4QSdLBKaao",
-      "title": "Pattaya 4K Walk Beach Road After the Rain. Thailand 2026.",
-      "channel_name": "Bangkok Walker",
-      "channel_slug": "bangkok-walker",
-      "channel_avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop&q=80",
-      "thumbnail_url": "https://i3.ytimg.com/vi/Z4QSdLBKaao/hqdefault.jpg",
-      "published_at": "2026-11-04T09:00:34+00:00",
-      "url": "https://www.youtube.com/watch?v=Z4QSdLBKaao"
     }
   ]
 }

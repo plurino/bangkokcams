@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-07T22:28:15.963Z",
+  "last_updated": "2026-12-08T09:44:52.619Z",
   "total_videos": 41,
   "videos": [
+    {
+      "id": "fhpHic6k9Ek",
+      "title": "Pattaya 4K Walk Soi BuaKhao, Beach Road. Morning Walk. Thailand Dec 2026.",
+      "channel_name": "Bangkok Walker",
+      "channel_slug": "bangkok-walker",
+      "channel_avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop&q=80",
+      "thumbnail_url": "https://i3.ytimg.com/vi/fhpHic6k9Ek/hqdefault.jpg",
+      "published_at": "2026-12-08T09:00:13+00:00",
+      "url": "https://www.youtube.com/watch?v=fhpHic6k9Ek"
+    },
     {
       "id": "xzF0f43gvts",
       "title": "MIRACLE 15th-Floor Fall Survival, Airport Queue Chaos & Tomorrowland 2026! | Pattaya News",
@@ -401,16 +411,6 @@
       "thumbnail_url": "https://i4.ytimg.com/vi/cJoTf_c3iNY/hqdefault.jpg",
       "published_at": "2026-11-08T11:00:15+00:00",
       "url": "https://www.youtube.com/watch?v=cJoTf_c3iNY"
-    },
-    {
-      "id": "fCsW0dOq4hs",
-      "title": "Pattaya 4K Walk Beach Road, Halloween and the Bikini Run, Thailand 2026.",
-      "channel_name": "Bangkok Walker",
-      "channel_slug": "bangkok-walker",
-      "channel_avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop&q=80",
-      "thumbnail_url": "https://i3.ytimg.com/vi/fCsW0dOq4hs/hqdefault.jpg",
-      "published_at": "2026-11-08T09:00:06+00:00",
-      "url": "https://www.youtube.com/watch?v=fCsW0dOq4hs"
     }
   ]
 }

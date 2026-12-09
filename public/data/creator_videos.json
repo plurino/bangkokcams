@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-08T23:03:58.192Z",
-  "total_videos": 40,
+  "last_updated": "2026-12-09T09:33:21.018Z",
+  "total_videos": 39,
   "videos": [
+    {
+      "id": "QyM9hbkEVME",
+      "title": "DON’T IGNORE THIS! Chelation & STDs with Dr. Champ at Wellthyme Clinic",
+      "channel_name": "ProWalks Bangkok",
+      "channel_slug": "prowalks-bangkok",
+      "channel_avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&auto=format&fit=crop&q=80",
+      "thumbnail_url": "https://i2.ytimg.com/vi/QyM9hbkEVME/hqdefault.jpg",
+      "published_at": "2026-12-09T02:00:07+00:00",
+      "url": "https://www.youtube.com/watch?v=QyM9hbkEVME"
+    },
     {
       "id": "fhpHic6k9Ek",
       "title": "Pattaya 4K Walk Soi BuaKhao, Beach Road. Morning Walk. Thailand Dec 2026.",
@@ -293,16 +303,6 @@
       "url": "https://www.youtube.com/watch?v=oRRe2Ki8YRs"
     },
     {
-      "id": "6QBlr0aXEEg",
-      "title": "Hidden Capybara Cafe in Pattaya 🤫 #shorts #pattaya #thailand",
-      "channel_name": "ProWalks Bangkok",
-      "channel_slug": "prowalks-bangkok",
-      "channel_avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&auto=format&fit=crop&q=80",
-      "thumbnail_url": "https://i3.ytimg.com/vi/6QBlr0aXEEg/hqdefault.jpg",
-      "published_at": "2026-11-22T02:00:23+00:00",
-      "url": "https://www.youtube.com/watch?v=6QBlr0aXEEg"
-    },
-    {
       "id": "_v4nAzfoZaM",
       "title": "Why KOH SAMET Is Thailand's Perfect Island Escape 🇹🇭 | Beaches, Hotel, Prices & Nightlife",
       "channel_name": "Retire Cheap Asia",
@@ -391,16 +391,6 @@
       "thumbnail_url": "https://i1.ytimg.com/vi/pYYUt_dGJR0/hqdefault.jpg",
       "published_at": "2026-11-11T11:00:10+00:00",
       "url": "https://www.youtube.com/watch?v=pYYUt_dGJR0"
-    },
-    {
-      "id": "xunA6P4YS4I",
-      "title": "3 Beautiful Great Value Pattaya Condos in Baan Suan Lalana",
-      "channel_name": "Global Travel Mate",
-      "channel_slug": "global-travel-mate",
-      "channel_avatar": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=200&auto=format&fit=crop&q=80",
-      "thumbnail_url": "https://i1.ytimg.com/vi/xunA6P4YS4I/hqdefault.jpg",
-      "published_at": "2026-11-09T02:00:30+00:00",
-      "url": "https://www.youtube.com/watch?v=xunA6P4YS4I"
     }
   ]
 }

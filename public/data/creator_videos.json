@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-10T17:41:34.958Z",
+  "last_updated": "2026-12-11T08:51:52.217Z",
   "total_videos": 41,
   "videos": [
+    {
+      "id": "EreOWm7IDkU",
+      "title": "Living in Thailand Q&A: Weirdest Food, Temple Traditions & Life in Isaan & MORE!",
+      "channel_name": "ProWalks Bangkok",
+      "channel_slug": "prowalks-bangkok",
+      "channel_avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&auto=format&fit=crop&q=80",
+      "thumbnail_url": "https://i2.ytimg.com/vi/EreOWm7IDkU/hqdefault.jpg",
+      "published_at": "2026-12-11T02:00:22+00:00",
+      "url": "https://www.youtube.com/watch?v=EreOWm7IDkU"
+    },
     {
       "id": "D5jo1nutfl0",
       "title": "Pattaya, How to still get Value for Money",
@@ -301,16 +311,6 @@
       "thumbnail_url": "https://i2.ytimg.com/vi/EbqYhHOV8Oo/hqdefault.jpg",
       "published_at": "2026-11-25T11:00:04+00:00",
       "url": "https://www.youtube.com/watch?v=EbqYhHOV8Oo"
-    },
-    {
-      "id": "gdZaAkr-XFM",
-      "title": "CHIANG RAI PART 1: White, Blue & Red Temples + Thailand’s Most UNREAL Cafe!",
-      "channel_name": "ProWalks Bangkok",
-      "channel_slug": "prowalks-bangkok",
-      "channel_avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&auto=format&fit=crop&q=80",
-      "thumbnail_url": "https://i4.ytimg.com/vi/gdZaAkr-XFM/hqdefault.jpg",
-      "published_at": "2026-11-25T02:00:07+00:00",
-      "url": "https://www.youtube.com/watch?v=gdZaAkr-XFM"
     },
     {
       "id": "oRRe2Ki8YRs",

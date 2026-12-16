@@ -1,7 +1,37 @@
 {
-  "last_updated": "2026-12-16T08:21:26.100Z",
-  "total_videos": 41,
+  "last_updated": "2026-12-16T19:16:03.901Z",
+  "total_videos": 44,
   "videos": [
+    {
+      "id": "pN_W36fYNgU",
+      "title": "How Italians Eat BREAKFAST in Sicily!! (I'm Still Shocked)",
+      "channel_name": "Mark Wiens",
+      "channel_slug": "mark-wiens",
+      "channel_avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200&auto=format&fit=crop&q=80",
+      "thumbnail_url": "https://i1.ytimg.com/vi/pN_W36fYNgU/hqdefault.jpg",
+      "published_at": "2026-12-16T11:00:17+00:00",
+      "url": "https://www.youtube.com/watch?v=pN_W36fYNgU"
+    },
+    {
+      "id": "vucnI8PUtvY",
+      "title": "Which Is the BEST Island To Visit In THAILAND 🇹🇭 | Phuket, Koh Samui, Koh Chang & Koh Samet",
+      "channel_name": "Retire Cheap Asia",
+      "channel_slug": "retire-cheap-asia",
+      "channel_avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&auto=format&fit=crop&q=80",
+      "thumbnail_url": "https://i3.ytimg.com/vi/vucnI8PUtvY/hqdefault.jpg",
+      "published_at": "2026-12-16T11:00:10+00:00",
+      "url": "https://www.youtube.com/watch?v=vucnI8PUtvY"
+    },
+    {
+      "id": "yWCmeWuyUec",
+      "title": "Pattaya 4K Walk Beach Road, Soi Night Out. Evening Walk. Thailand Dec 2026.",
+      "channel_name": "Bangkok Walker",
+      "channel_slug": "bangkok-walker",
+      "channel_avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop&q=80",
+      "thumbnail_url": "https://i2.ytimg.com/vi/yWCmeWuyUec/hqdefault.jpg",
+      "published_at": "2026-12-16T09:00:36+00:00",
+      "url": "https://www.youtube.com/watch?v=yWCmeWuyUec"
+    },
     {
       "id": "Erp0cb2Iq0o",
       "title": "Today we’re checking out Shambalooloo: Authentic Israeli & Mediterranean Grill, South Pattaya Road.",

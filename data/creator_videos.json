@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T19:16:03.901Z",
-  "total_videos": 44,
+  "last_updated": "2026-12-17T01:41:57.908Z",
+  "total_videos": 43,
   "videos": [
     {
       "id": "pN_W36fYNgU",
@@ -431,16 +431,6 @@
       "thumbnail_url": "https://i4.ytimg.com/vi/ooaSwLG4jx8/hqdefault.jpg",
       "published_at": "2026-11-18T11:00:34+00:00",
       "url": "https://www.youtube.com/watch?v=ooaSwLG4jx8"
-    },
-    {
-      "id": "5A_CMX81t7c",
-      "title": "I Found Paradise in China: Walking the MOST Beautiful Coastline in Sanya",
-      "channel_name": "Bangkok 112",
-      "channel_slug": "bangkok-112",
-      "channel_avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&auto=format&fit=crop&q=80",
-      "thumbnail_url": "https://i2.ytimg.com/vi/5A_CMX81t7c/hqdefault.jpg",
-      "published_at": "2026-11-17T00:48:30+00:00",
-      "url": "https://www.youtube.com/watch?v=5A_CMX81t7c"
     }
   ]
 }

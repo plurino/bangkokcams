@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T03:52:52.982Z",
-  "total_videos": 44,
+  "last_updated": "2026-12-18T11:57:48.873Z",
+  "total_videos": 43,
   "videos": [
     {
       "id": "H8DAV8VnQD4",
@@ -431,16 +431,6 @@
       "thumbnail_url": "https://i1.ytimg.com/vi/DT9b779li9U/hqdefault.jpg",
       "published_at": "2026-11-20T02:00:27+00:00",
       "url": "https://www.youtube.com/watch?v=DT9b779li9U"
-    },
-    {
-      "id": "ooaSwLG4jx8",
-      "title": "India’s Most FOOD-OBSESSED City — Street Food in Lucknow!!",
-      "channel_name": "Mark Wiens",
-      "channel_slug": "mark-wiens",
-      "channel_avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200&auto=format&fit=crop&q=80",
-      "thumbnail_url": "https://i4.ytimg.com/vi/ooaSwLG4jx8/hqdefault.jpg",
-      "published_at": "2026-11-18T11:00:34+00:00",
-      "url": "https://www.youtube.com/watch?v=ooaSwLG4jx8"
     }
   ]
 }

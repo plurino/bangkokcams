@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-18T21:34:05.759Z",
-  "total_videos": 43,
+  "last_updated": "2026-12-19T03:48:33.573Z",
+  "total_videos": 44,
   "videos": [
+    {
+      "id": "MSgIQHnS_ms",
+      "title": "Italy's DANCING Sandwich King!!",
+      "channel_name": "Mark Wiens",
+      "channel_slug": "mark-wiens",
+      "channel_avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200&auto=format&fit=crop&q=80",
+      "thumbnail_url": "https://i2.ytimg.com/vi/MSgIQHnS_ms/hqdefault.jpg",
+      "published_at": "2026-12-18T23:00:04+00:00",
+      "url": "https://www.youtube.com/watch?v=MSgIQHnS_ms"
+    },
     {
       "id": "H8DAV8VnQD4",
       "title": "10 BEST Things To Do In Pattaya (No Bars Required!) Check these out!",

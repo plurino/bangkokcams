@@ -1,7 +1,27 @@
 {
-  "last_updated": "2026-12-24T01:08:53.867Z",
-  "total_videos": 46,
+  "last_updated": "2026-12-24T09:48:46.877Z",
+  "total_videos": 47,
   "videos": [
+    {
+      "id": "CnjEbxK_wvo",
+      "title": "Exploring Jomtien Beach Road | Pattaya Walkabout #shorts #pattaya #thailand",
+      "channel_name": "ProWalks Bangkok",
+      "channel_slug": "prowalks-bangkok",
+      "channel_avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&auto=format&fit=crop&q=80",
+      "thumbnail_url": "https://i4.ytimg.com/vi/CnjEbxK_wvo/hqdefault.jpg",
+      "published_at": "2026-12-24T02:00:24+00:00",
+      "url": "https://www.youtube.com/watch?v=CnjEbxK_wvo"
+    },
+    {
+      "id": "AOYxNCJtL8c",
+      "title": "How to do Pattaya on the Cheap",
+      "channel_name": "Global Travel Mate",
+      "channel_slug": "global-travel-mate",
+      "channel_avatar": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=200&auto=format&fit=crop&q=80",
+      "thumbnail_url": "https://i2.ytimg.com/vi/AOYxNCJtL8c/hqdefault.jpg",
+      "published_at": "2026-12-24T02:00:22+00:00",
+      "url": "https://www.youtube.com/watch?v=AOYxNCJtL8c"
+    },
     {
       "id": "pxrnXBjl1dA",
       "title": "My Top 5 Budget Hotels in PATTAYA 🇹🇭 | Great Prices, Prime Locations & Honest Reviews",
@@ -351,16 +371,6 @@
       "thumbnail_url": "https://i2.ytimg.com/vi/E5G9GpUs4_k/hqdefault.jpg",
       "published_at": "2026-12-04T09:00:07+00:00",
       "url": "https://www.youtube.com/watch?v=E5G9GpUs4_k"
-    },
-    {
-      "id": "bNU4nlWugjY",
-      "title": "Pattaya Property Tour: Spacious Condos & WHAT A SEAVIEW! with Cornerstone",
-      "channel_name": "ProWalks Bangkok",
-      "channel_slug": "prowalks-bangkok",
-      "channel_avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&auto=format&fit=crop&q=80",
-      "thumbnail_url": "https://i3.ytimg.com/vi/bNU4nlWugjY/hqdefault.jpg",
-      "published_at": "2026-12-04T02:00:05+00:00",
-      "url": "https://www.youtube.com/watch?v=bNU4nlWugjY"
     },
     {
       "id": "-JuNQeNHv3g",

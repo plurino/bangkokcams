@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T09:51:56.116Z",
-  "total_videos": 47,
+  "last_updated": "2026-12-25T18:17:38.617Z",
+  "total_videos": 45,
   "videos": [
     {
       "id": "-vt2mvasGJI",
@@ -451,26 +451,6 @@
       "thumbnail_url": "https://i4.ytimg.com/vi/CtsixqSHFqQ/hqdefault.jpg",
       "published_at": "2026-11-27T02:00:38+00:00",
       "url": "https://www.youtube.com/watch?v=CtsixqSHFqQ"
-    },
-    {
-      "id": "xErhsQ242bg",
-      "title": "I Tried Canada's BIGGEST Lobsters!! (Nova Scotia) 🇨🇦",
-      "channel_name": "Mark Wiens",
-      "channel_slug": "mark-wiens",
-      "channel_avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200&auto=format&fit=crop&q=80",
-      "thumbnail_url": "https://i1.ytimg.com/vi/xErhsQ242bg/hqdefault.jpg",
-      "published_at": "2026-11-25T11:00:18+00:00",
-      "url": "https://www.youtube.com/watch?v=xErhsQ242bg"
-    },
-    {
-      "id": "EbqYhHOV8Oo",
-      "title": "What's Really Like Arriving In Thailand Now 🇹🇭 | Airport E-Gates, Immigration Checks & Entry Rules",
-      "channel_name": "Retire Cheap Asia",
-      "channel_slug": "retire-cheap-asia",
-      "channel_avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&auto=format&fit=crop&q=80",
-      "thumbnail_url": "https://i2.ytimg.com/vi/EbqYhHOV8Oo/hqdefault.jpg",
-      "published_at": "2026-11-25T11:00:04+00:00",
-      "url": "https://www.youtube.com/watch?v=EbqYhHOV8Oo"
     }
   ]
 }

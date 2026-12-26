@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-26T09:24:23.675Z",
-  "total_videos": 46,
+  "last_updated": "2026-12-26T17:17:45.123Z",
+  "total_videos": 47,
   "videos": [
+    {
+      "id": "VgAojYy43l8",
+      "title": "Italy's Seafood Pasta King!! (Sicily)",
+      "channel_name": "Mark Wiens",
+      "channel_slug": "mark-wiens",
+      "channel_avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200&auto=format&fit=crop&q=80",
+      "thumbnail_url": "https://i3.ytimg.com/vi/VgAojYy43l8/hqdefault.jpg",
+      "published_at": "2026-12-26T11:00:05+00:00",
+      "url": "https://www.youtube.com/watch?v=VgAojYy43l8"
+    },
     {
       "id": "9x-kQqIU1hQ",
       "title": "Pattaya 4K Sunny Walk Beach Road Soi 6, Soi 8, RUNWAY MARKET a.m. Thailand Dec 2026.",
